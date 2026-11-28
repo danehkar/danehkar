@@ -9,7 +9,7 @@
 <a target="_blank" href="https://scholar.google.com/citations?user=a2LX8coAAAAJ"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/googlescholar-icon.png" alt="GoogleScholar" /></a>
 <a target="_blank" href="https://www.scopus.com/authid/detail.uri?authorId=34972723700"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/scopus-icon.png" alt="Scopus" /></a>
 <a target="_blank" href="https://www.webofscience.com/wos/author/rid/C-2053-2009"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/wos-icon.png" alt="Web of Science" /></a>
-<a target="_blank" href="https://ui.adsabs.harvard.edu/search/q=orcid:0000-0003-4552-5997"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/ads-icon.png" alt="ADS" /></a>
+<a target="_blank" href="https://scixplorer.org/search/q=orcid:0000-0003-4552-5997"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/scix-icon.png" alt="SciX" /></a>
 <a target="_blank" href="https://dblp.org/pid/211/7731"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/dblp-icon.png" alt="DBLP" /></a>
 <a target="_blank" href="https://pypi.org/user/danehkar/"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/pypi-icon.png" alt="PyPI" /></a>
 <a target="_blank" href="https://huggingface.co/danehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/huggingface-icon.png" alt="HuggingFace" /></a>

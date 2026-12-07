@@ -60,11 +60,11 @@ Here are some ideas to get you started:
   <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=chianti-tools&repo=chianti-tools&theme=default_repocard" alt="chianti-tools"/>
 </a>
 <br />
-<a href="https://github.com/atomneb/AtomNeb-py">
-  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=atomneb&repo=AtomNeb-py&theme=default_repocard" alt="AtomNeb-py" />
-</a>
 <a href="https://github.com/equib/pyEQUIB">
   <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=equib&repo=pyEQUIB&theme=default_repocard" alt="pyEQUIB" />
+</a>
+<a href="https://github.com/atomneb/AtomNeb-py">
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=atomneb&repo=AtomNeb-py&theme=default_repocard" alt="AtomNeb-py" />
 </a>
 <br />
 <a href="https://github.com/xstarkit/MPI_XSTAR">

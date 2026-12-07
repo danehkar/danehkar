@@ -5,6 +5,10 @@
 
 [![Ashkbiz Danehkar](https://raw.githubusercontent.com/danehkar/danehkar/main/github-header2.webp)](https://www.danehkar.net/)
 
+I am a scientist working in observational astronomy, computational astrophysics, scientific software development, and artificial intelligence for astronomy. My research interests include black holes and active galactic nuclei, high-energy astrophysics, galactic feedback, ionized astrophysical plasmas, and AI-assisted scientific discovery.
+
+My software development activities focus on photoionization modeling, atomic data, plasma diagnostics, high-performance scientific computing, and AI agents for astronomical data discovery.
+
 <a target="_blank" href="https://orcid.org/0000-0003-4552-5997"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/orcid-icon.png" alt="ORCID" /></a>
 <a target="_blank" href="https://scholar.google.com/citations?user=a2LX8coAAAAJ"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/googlescholar-icon.png" alt="Google Scholar" /></a>
 <a target="_blank" href="https://www.scopus.com/authid/detail.uri?authorId=34972723700"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/scopus-icon.png" alt="Scopus" /></a>
@@ -14,7 +18,7 @@
 <a target="_blank" href="https://pypi.org/user/danehkar/"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/pypi-icon.png" alt="PyPI" /></a>
 <a target="_blank" href="https://huggingface.co/danehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/huggingface-icon.png" alt="Hugging Face" /></a>
 <a target="_blank" href="https://app.dimensions.ai/details/entities/publication/author/ur.07512031005.22"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/dimensions-icon.png" alt="Dimensions AI" /></a>
-<details><summary>. . .&nbsp;</summary>
+<details><summary>Additional professional profiles</summary>
 <a target="_blank" href="https://arxiv.org/a/danehkar_a_1"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/arxiv-icon.png" alt="arXiv" /></a>
 <a target="_blank" href="https://www.prophy.ai/author/2775969/"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/prophyscience-icon.png" alt="ProphyScience" /></a>
 <a target="_blank" href="https://www.semanticscholar.org/author/37222186"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/semanticscholar-icon.png" alt="Semantic Scholar" /></a>
@@ -48,8 +52,6 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
----
-
 ## Scientific Software
 
 <a href="https://github.com/xstar-tools/xstar-tools" alt="xstar-tools" >
@@ -75,7 +77,11 @@ Here are some ideas to get you started:
 </a>
 <br />
 
----
+## Astroinformatics and AI for Astronomy
+
+<a href="https://github.com/NASA-IMPACT/astroakd-bench" alt="astroakd-bench" >
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=NASA-IMPACT&repo=astroakd-bench&theme=default_repocard" />
+</a>
 
 ## Interactive Jupyter Notebooks
 
@@ -100,7 +106,12 @@ Here are some ideas to get you started:
 </table>
 </center>
 
----
+## Research and Academic Websites
+
+[Research Website](https://danehkar.net/) |
+[Scientific Software](https://danehkar.github.io/) |
+[Publications](https://danehkar.net/publications/) |
+[CV](https://danehkar.net/cv/)
 
 ## GitHub Statistics
 

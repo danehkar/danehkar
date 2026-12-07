@@ -5,7 +5,7 @@
 
 [![Ashkbiz Danehkar](https://raw.githubusercontent.com/danehkar/danehkar/main/github-header2.webp)](https://www.danehkar.net/)
 
-I am a scientist working in observational astronomy, computational astrophysics, scientific software development, and artificial intelligence for astronomy. My research interests include black holes and active galactic nuclei, high-energy astrophysics, galactic feedback, ionized astrophysical plasmas, and AI-assisted scientific discovery.
+I am a scientist and astrophysicist working in observational astronomy, computational astrophysics, scientific software development, and artificial intelligence (AI) for astronomy. My research interests include black holes and active galactic nuclei, high-energy astrophysics, galactic feedback, ionized astrophysical plasmas, and AI-assisted scientific discovery.
 
 My software development activities focus on photoionization modeling, atomic data, plasma diagnostics, high-performance scientific computing, and AI agents for astronomical data discovery.
 
@@ -54,38 +54,39 @@ Here are some ideas to get you started:
 
 ## Scientific Software
 
-<a href="https://github.com/xstar-tools/xstar-tools" alt="xstar-tools" >
-  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=xstar-tools&repo=xstar-tools&theme=default_repocard" />
+<a href="https://github.com/xstar-tools/xstar-tools">
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=xstar-tools&repo=xstar-tools&theme=default_repocard" alt="xstar-tools" />
 </a>
-<a href="https://github.com/chianti-tools/chianti-tools" alt="chianti-tools">
-  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=chianti-tools&repo=chianti-tools&theme=default_repocard" />
-</a>
-<br />
-<a href="https://github.com/atomneb/AtomNeb-py" alt="AtomNeb-py" >
-  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=atomneb&repo=AtomNeb-py&theme=default_repocard" />
-</a>
-<a href="https://github.com/equib/pyEQUIB" alt="pyEQUIB" >
-  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=equib&repo=pyEQUIB&theme=default_repocard" />
+<a href="https://github.com/chianti-tools/chianti-tools">
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=chianti-tools&repo=chianti-tools&theme=default_repocard" alt="chianti-tools"/>
 </a>
 <br />
-<br />
-<a href="https://github.com/xstarkit/MPI_XSTAR" alt="MPI_XSTAR">
-  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=xstarkit&repo=MPI_XSTAR&theme=default_repocard" />
+<a href="https://github.com/atomneb/AtomNeb-py">
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=atomneb&repo=AtomNeb-py&theme=default_repocard" alt="AtomNeb-py" />
 </a>
-<a href="https://github.com/mcfit/slmpi_emcee" alt="slmpi_emcee">
-  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=mcfit&repo=slmpi_emcee&theme=default_repocard" />
+<a href="https://github.com/equib/pyEQUIB">
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=equib&repo=pyEQUIB&theme=default_repocard" alt="pyEQUIB" />
+</a>
+<br />
+<a href="https://github.com/xstarkit/MPI_XSTAR">
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=xstarkit&repo=MPI_XSTAR&theme=default_repocard" alt="MPI_XSTAR" />
+</a>
+<a href="https://github.com/mcfit/slmpi_emcee">
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=mcfit&repo=slmpi_emcee&theme=default_repocard" alt="slmpi_emcee" />
 </a>
 <br />
 
 ## Astroinformatics and AI for Astronomy
 
-<a href="https://github.com/NASA-IMPACT/astroakd-bench" alt="astroakd-bench" >
-  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=NASA-IMPACT&repo=astroakd-bench&theme=default_repocard" />
+<a href="https://github.com/NASA-IMPACT/astroakd-bench">
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=NASA-IMPACT&repo=astroakd-bench&theme=default_repocard" alt="astroakd-bench" />
+</a>
+<a href="https://github.com/NASA-IMPACT/astroquery-mcp">
+  <img align="center" src="https://danehkar-github-readme-stats.vercel.app/api/pin/?username=NASA-IMPACT&repo=astroquery-mcp&theme=default_repocard" alt="astroakd-bench" />
 </a>
 
 ## Interactive Jupyter Notebooks
 
-<center>
 <table>
     <tr>
         <td align="left">
@@ -104,7 +105,6 @@ Here are some ideas to get you started:
         </td>
     </tr>
 </table>
-</center>
 
 ## Research and Academic Websites
 

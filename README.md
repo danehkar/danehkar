@@ -20,19 +20,18 @@ My software development activities focus on photoionization modeling, atomic dat
 <a target="_blank" href="https://app.dimensions.ai/details/entities/publication/author/ur.07512031005.22"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/dimensions-icon.png" alt="Dimensions AI" /></a>
 <details><summary>Additional professional profiles</summary>
 <a target="_blank" href="https://arxiv.org/a/danehkar_a_1"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/arxiv-icon.png" alt="arXiv" /></a>
-<a target="_blank" href="https://www.prophy.ai/author/2775969/"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/prophyscience-icon.png" alt="ProphyScience" /></a>
-<a target="_blank" href="https://www.semanticscholar.org/author/37222186"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/semanticscholar-icon.png" alt="Semantic Scholar" /></a>
-<a target="_blank" href="https://sciprofiles.com/profile/171238"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/sciprofiles-icon.png" alt="SciProfiles" /></a>
-<a target="_blank" href="https://openalex.org/authors/A5037213463"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/openalex-icon.png" alt="OpenAlex" /></a>
-<a target="_blank" href="https://www.researchgate.net/profile/Ashkbiz_Danehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/researchgate-icon.png" alt="ResearchGate" /></a>
-<a target="_blank" href="https://inspirehep.net/authors/1048604"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/inspirehep-icon.png" alt="INSPIRE-HEP" /></a>
-<a target="_blank" href="https://aminer.org/profile/562d68c645cedb3398df0bac"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/aminer-icon.png" alt="AMiner" /></a>
-<a target="_blank" href="https://www.lens.org/lens/profile/476128377"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/lens-icon.png" alt="Lens" /></a>
-<a target="_blank" href="https://loop.frontiersin.org/people/129030/"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/loop-icon.png" alt="Loop" /></a>
-<a target="_blank" href="https://speakerdeck.com/danehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/speakerdeck-icon.png" alt="SpeakerDeck" /></a>
 <a target="_blank" href="https://figshare.com/authors/wd/2638657"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/figshare-icon.png" alt="figshare" /></a>
-<a target="_blank" href="https://sketchfab.com/danehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/sketchfab-icon.png" alt="Sketchfab" /></a>
+<a target="_blank" href="https://www.semanticscholar.org/author/37222186"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/semanticscholar-icon.png" alt="Semantic Scholar" /></a>
+<a target="_blank" href="https://openalex.org/authors/A5037213463"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/openalex-icon.png" alt="OpenAlex" /></a>
+<a target="_blank" href="https://inspirehep.net/authors/1048604"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/inspirehep-icon.png" alt="INSPIRE-HEP" /></a>
+<a target="_blank" href="https://www.researchgate.net/profile/Ashkbiz_Danehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/researchgate-icon.png" alt="ResearchGate" /></a>
+<a target="_blank" href="https://sciprofiles.com/profile/171238"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/sciprofiles-icon.png" alt="SciProfiles" /></a>
+<a target="_blank" href="https://loop.frontiersin.org/people/129030/"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/loop-icon.png" alt="Loop" /></a>
+<a target="_blank" href="https://www.lens.org/lens/profile/476128377"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/lens-icon.png" alt="Lens" /></a>
+<a target="_blank" href="https://aminer.org/profile/562d68c645cedb3398df0bac"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/aminer-icon.png" alt="AMiner" /></a>
+<a target="_blank" href="https://speakerdeck.com/danehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/speakerdeck-icon.png" alt="SpeakerDeck" /></a>
 <a target="_blank" href="https://www.slideshare.net/AshkbizDanehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/slideshare-icon.png" alt="SlideShare" /></a>
+<a target="_blank" href="https://sketchfab.com/danehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/sketchfab-icon.png" alt="Sketchfab" /></a>
 <a target="_blank" rel="me" href="https://aus.social/@danehkar"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/mastodon-icon.png" alt="Mastodon" /></a>
 <a target="_blank" href="https://isni.org/isni/0000000418994015"><img src="https://raw.githubusercontent.com/danehkar/danehkar/main/images/isni-icon.png" alt="ISNI" /></a>
 </details>

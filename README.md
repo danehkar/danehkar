@@ -94,13 +94,8 @@ Here are some ideas to get you started:
         <td align="left">
           :computer: <a href="https://github.com/equib/pyEQUIB"><b>pyEQUIB</b></a> <a target="_blank" href="https://mybinder.org/v2/gh/equib/pyEQUIB/HEAD?labpath=Notebooks.ipynb"><img src="https://mybinder.org/badge_logo.svg" alt="Binder" /></a> 
         </td>
-    </tr>
-    <tr>
         <td align="left">
           :computer: <a href="https://github.com/mcfit/pyemcee"><b>pyemcee</b></a>  <a target="_blank" href="https://mybinder.org/v2/gh/mcfit/pyemcee/HEAD?labpath=Notebook.ipynb"><img src="https://mybinder.org/badge_logo.svg" alt="Binder" /></a>
-        </td>
-        <td align="left">
-          :computer: <a href="https://github.com/mcfit/idl_emcee"><b>idl_emcee</b></a> <a target="_blank" href="https://mybinder.org/v2/gh/mcfit/idl_emcee/HEAD?labpath=Notebook.ipynb"><img src="https://mybinder.org/badge_logo.svg" alt="Binder" /></a>
         </td>
     </tr>
 </table>
